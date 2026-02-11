@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Weather & Time</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-wrapper">
+      <header class="app-header">
+        <h1>My Weather &amp; Time</h1>
+        <p class="subtitle">Location-based current time and 7-day forecast</p>
+      </header>
+
+      <main class="app-main">
+        <section class="location-section card">
+          <div class="location-header">
+            <h2>Location</h2>
+            <button id="useMyLocationBtn" class="primary-button">
+              Use My Location
+            </button>
+          </div>
+          <div class="location-search">
+            <input
+              id="cityInput"
+              type="text"
+              placeholder="Or type a city name (e.g. London)"
+            />
+            <button id="searchCityBtn" class="secondary-button">Search</button>
+          </div>
+          <p id="locationDisplay" class="location-display">No location selected yet.</p>
+          <p id="statusMessage" class="status-message"></p>
+        </section>
+
+        <section class="current-section card">
+          <h2>Current Time &amp; Temperature</h2>
+          <div class="current-content">
+            <div class="current-time">
+              <span class="label">Local Time</span>
+              <span id="timeDisplay" class="value">--:--:--</span>
+            </div>
+            <div class="current-temp">
+              <span class="label">Temperature</span>
+              <span id="tempDisplay" class="value">-- °C</span>
+            </div>
+            <div class="current-conditions">
+              <span class="label">Conditions</span>
+              <span id="conditionsDisplay" class="value">--</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="forecast-section card">
+          <h2>7-Day Forecast</h2>
+          <div id="forecastGrid" class="forecast-grid">
+            <!-- Forecast cards injected by JavaScript -->
+          </div>
+        </section>
+      </main>
+
+      <footer class="app-footer">
+        <p>
+          Powered by
+          <a href="https://openweathermap.org/api" target="_blank" rel="noreferrer"
+            >OpenWeatherMap</a
+          >
+        </p>
+        
+      </footer>
+    </div>
+
+    <script src="app.js" type="module"></script>
+  </body>
+</html>
+
